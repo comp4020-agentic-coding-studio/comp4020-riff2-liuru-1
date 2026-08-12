@@ -1,9 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The collection — A way into CBETA</title>
+    <title
+      data-title-en="The collection — A way into CBETA"
+      data-title-zh="館藏內容——走進 CBETA"
+      >The collection — A way into CBETA</title
+    >
     <meta
       name="description"
       content="What's actually in CBETA's archive: the Taishō Tripiṭaka, the Xuzangjing, the Jiaxing Canon, and more, with a worked example."
@@ -15,8 +19,14 @@
     <header class="site">
       <div class="site-header-inner">
         <a class="site-title" href="./"
-          >A way into CBETA<small>an unofficial guide, not the archive itself</small></a
+          ><span data-i18n="en">A way into CBETA</span><span data-i18n="zh" lang="zh"
+            >走進 CBETA</span
+          ><small
+            ><span data-i18n="en">an unofficial guide, not the archive itself</span
+            ><span data-i18n="zh" lang="zh">非官方指南，並非典藏本身</span></small
+          ></a
         >
+        <button class="lang-toggle" type="button" aria-label="Switch to Chinese">中文</button>
         <button
           class="nav-toggle"
           type="button"
@@ -26,104 +36,240 @@
           Menu
         </button>
         <nav class="primary" id="primary-nav" aria-label="Primary">
-          <a href="./">Home</a>
-          <a href="./about.html">About CBETA</a>
-          <a href="./collection.html">The collection</a>
-          <a href="./read.html">How to read a sutra</a>
-          <a href="./contact.html">Support &amp; contact</a>
+          <a href="./"
+            ><span data-i18n="en">Home</span><span data-i18n="zh" lang="zh">首頁</span></a
+          >
+          <a href="./about.html"
+            ><span data-i18n="en">About CBETA</span><span data-i18n="zh" lang="zh"
+              >關於 CBETA</span
+            ></a
+          >
+          <a href="./collection.html"
+            ><span data-i18n="en">The collection</span><span data-i18n="zh" lang="zh"
+              >館藏內容</span
+            ></a
+          >
+          <a href="./read.html"
+            ><span data-i18n="en">How to read a sutra</span><span data-i18n="zh" lang="zh"
+              >如何閱讀經文</span
+            ></a
+          >
+          <a href="./contact.html"
+            ><span data-i18n="en">Support &amp; contact</span><span data-i18n="zh" lang="zh"
+              >支持與聯絡</span
+            ></a
+          >
         </nav>
       </div>
     </header>
     <main id="main">
-      <h1>What's actually in the archive</h1>
+      <svg
+        class="scroll-art small"
+        viewBox="0 0 400 160"
+        role="img"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <rect x="0" y="8" width="24" height="144" rx="12" fill="#7c2517" />
+        <rect x="4" y="8" width="4" height="144" fill="#a3311f" opacity="0.5" />
+        <rect x="376" y="8" width="24" height="144" rx="12" fill="#7c2517" />
+        <rect x="392" y="8" width="4" height="144" fill="#a3311f" opacity="0.5" />
+        <rect x="22" y="16" width="356" height="128" fill="#f1ebdd" stroke="#d8cdb4" stroke-width="2" />
+        <g stroke="#d8cdb4" stroke-width="1">
+          <line x1="70" y1="26" x2="70" y2="134" />
+          <line x1="118" y1="26" x2="118" y2="134" />
+          <line x1="166" y1="26" x2="166" y2="134" />
+          <line x1="214" y1="26" x2="214" y2="134" />
+          <line x1="262" y1="26" x2="262" y2="134" />
+          <line x1="310" y1="26" x2="310" y2="134" />
+        </g>
+        <g fill="#241f1a" opacity="0.55">
+          <rect x="76" y="40" width="6" height="10" />
+          <rect x="76" y="58" width="6" height="6" />
+          <rect x="76" y="78" width="6" height="14" />
+          <rect x="124" y="46" width="6" height="8" />
+          <rect x="124" y="66" width="6" height="12" />
+          <rect x="172" y="40" width="6" height="10" />
+          <rect x="172" y="70" width="6" height="6" />
+          <rect x="220" y="50" width="6" height="16" />
+          <rect x="268" y="44" width="6" height="10" />
+          <rect x="268" y="72" width="6" height="8" />
+          <rect x="316" y="50" width="6" height="12" />
+        </g>
+        <circle cx="330" cy="112" r="16" fill="#a3311f" opacity="0.85" />
+        <rect x="323" y="105" width="14" height="14" fill="#faf6ee" opacity="0.9" />
+      </svg>
+
+      <h1>
+        <span data-i18n="en">What's actually in the archive</span
+        ><span data-i18n="zh" lang="zh">典藏裡究竟有什麼</span>
+      </h1>
       <p class="lede">
-        "The Buddhist canon" undersells it: CBETA isn't one collection but several, stacked on
-        top of the Taishō Tripiṭaka that scholars have used as the standard reference edition
-        since the 1920s and 30s. Here's what each part is, in plain terms.
+        <span data-i18n="en"
+          >"The Buddhist canon" undersells it: CBETA isn't one collection but several, stacked
+          on top of the Taishō Tripiṭaka that scholars have used as the standard reference
+          edition since the 1920s and 30s. Here's what each part is, in plain terms.</span
+        ><span data-i18n="zh" lang="zh"
+          >「佛教大藏經」這個說法其實低估了它：CBETA
+          並非單一典藏，而是疊加在《大正藏》之上的多套典藏——《大正藏》自 1920、30
+          年代起便是學界公認的標準版本。以下用白話說明每一部分是什麼。</span
+        >
       </p>
 
       <table class="canon">
         <caption>
-          The major collections in CBETA, and what's in each
+          <span data-i18n="en">The major collections in CBETA, and what's in each</span
+          ><span data-i18n="zh" lang="zh">CBETA 的主要典藏及其內容</span>
         </caption>
         <thead>
           <tr>
-            <th scope="col">Collection</th>
-            <th scope="col">Code</th>
-            <th scope="col">What it is</th>
+            <th scope="col">
+              <span data-i18n="en">Collection</span
+              ><span data-i18n="zh" lang="zh">典藏</span>
+            </th>
+            <th scope="col">
+              <span data-i18n="en">Code</span><span data-i18n="zh" lang="zh">代號</span>
+            </th>
+            <th scope="col">
+              <span data-i18n="en">What it is</span
+              ><span data-i18n="zh" lang="zh">內容說明</span>
+            </th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Taishō Tripiṭaka</td>
+            <td>
+              <span data-i18n="en">Taishō Tripiṭaka</span
+              ><span data-i18n="zh" lang="zh">大正藏</span>
+            </td>
             <td><code>T</code></td>
             <td>
-              The core: volumes 1–55 and 85 of the modern Japanese scholarly edition (1924–1934),
-              itself a collation of the Korean, Song, Yuan and Ming canons against Dunhuang,
-              Pāli and Sanskrit manuscripts. Sūtras, monastic rules, commentaries and treatises.
+              <span data-i18n="en"
+                >The core: volumes 1–55 and 85 of the modern Japanese scholarly edition
+                (1924–1934), itself a collation of the Korean, Song, Yuan and Ming canons
+                against Dunhuang, Pāli and Sanskrit manuscripts. Sūtras, monastic rules,
+                commentaries and treatises.</span
+              ><span data-i18n="zh" lang="zh"
+                >核心典藏：現代日本學術版（1924–1934 年）第 1–55 冊與第 85
+                冊，本身即是以高麗藏、宋藏、元藏、明藏為底本，再與敦煌寫本、巴利文與梵文寫本
+                校勘而成。內容涵蓋經、律、論與注疏。</span
+              >
             </td>
           </tr>
           <tr>
-            <td>Xuzangjing (Shinsan Zokuzōkyō)</td>
+            <td>
+              <span data-i18n="en">Xuzangjing (Shinsan Zokuzōkyō)</span
+              ><span data-i18n="zh" lang="zh">卍續藏（新纂大日本續藏經）</span>
+            </td>
             <td><code>X</code></td>
             <td>
-              90 further volumes of texts the Taishō editors left out — later commentaries and
-              writings, mostly from the Chan and Pure Land traditions.
+              <span data-i18n="en"
+                >90 further volumes of texts the Taishō editors left out — later commentaries
+                and writings, mostly from the Chan and Pure Land traditions.</span
+              ><span data-i18n="zh" lang="zh"
+                >再加 90 冊《大正藏》編者未收錄的文本——多為禪宗與淨土宗傳統的後世注疏與著作。</span
+              >
             </td>
           </tr>
           <tr>
-            <td>Jiaxing Canon</td>
+            <td>
+              <span data-i18n="en">Jiaxing Canon</span
+              ><span data-i18n="zh" lang="zh">嘉興藏</span>
+            </td>
             <td><code>J</code></td>
             <td>
-              Selections from a Ming–Qing dynasty print canon, added for material the other two
-              don't cover.
+              <span data-i18n="en"
+                >Selections from a Ming–Qing dynasty print canon, added for material the other
+                two don't cover.</span
+              ><span data-i18n="zh" lang="zh"
+                >選錄自明清時期刊印的大藏經，補足前兩套典藏未涵蓋的內容。</span
+              >
             </td>
           </tr>
           <tr>
-            <td>Stone-carved sutra rubbings</td>
+            <td>
+              <span data-i18n="en">Stone-carved sutra rubbings</span
+              ><span data-i18n="zh" lang="zh">石刻經文拓片</span>
+            </td>
             <td>—</td>
             <td>
-              Rubbings of Buddhist texts carved into stone during the Northern Dynasties, a
-              medium print editions can't represent.
+              <span data-i18n="en"
+                >Rubbings of Buddhist texts carved into stone during the Northern Dynasties, a
+                medium print editions can't represent.</span
+              ><span data-i18n="zh" lang="zh"
+                >北朝時期刻於石上的佛教文本拓片，這是印刷版本無法呈現的媒材。</span
+              >
             </td>
           </tr>
           <tr>
-            <td>Modern works &amp; catalogues</td>
+            <td>
+              <span data-i18n="en">Modern works &amp; catalogues</span
+              ><span data-i18n="zh" lang="zh">現代著作與目錄</span>
+            </td>
             <td>—</td>
             <td>
-              Contemporary scholarship and reference material, reviewed for inclusion by an
-              advisory committee since 2024.
+              <span data-i18n="en"
+                >Contemporary scholarship and reference material, reviewed for inclusion by an
+                advisory committee since 2024.</span
+              ><span data-i18n="zh" lang="zh"
+                >當代學術著作與參考資料，2024 年起由諮詢委員會審議是否收錄。</span
+              >
             </td>
           </tr>
         </tbody>
       </table>
 
       <div class="panel">
-        <h2>A worked example: the Diamond Sūtra</h2>
+        <h2>
+          <span data-i18n="en">A worked example: the Diamond Sūtra</span
+          ><span data-i18n="zh" lang="zh">實例演練：《金剛經》</span>
+        </h2>
         <p>
-          One short, famous text shows how the pieces fit together. Kumārajīva's Chinese
-          translation of the Diamond Sūtra (金剛經) sits in the Taishō Tripiṭaka as text number
-          235, in volume 8 — cited in CBETA's own shorthand as <code>T08n0235</code>. Every text
-          in the archive has an address like this: canon letter, volume number, text number,
-          then page, register and line. Once you can read one, you can find any of the others.
-          <a href="./read.html">Here's how to actually open it.</a>
+          <span data-i18n="en"
+            >One short, famous text shows how the pieces fit together. Kumārajīva's Chinese
+            translation of the Diamond Sūtra (金剛經) sits in the Taishō Tripiṭaka as text
+            number 235, in volume 8 — cited in CBETA's own shorthand as
+            <code>T08n0235</code>. Every text in the archive has an address like this: canon
+            letter, volume number, text number, then page, register and line. Once you can read
+            one, you can find any of the others.
+            <a href="./read.html">Here's how to actually open it.</a></span
+          ><span data-i18n="zh" lang="zh"
+            >一部簡短又著名的經文，正好能說明各部分如何組合在一起。鳩摩羅什漢譯的《金剛經》收在
+            《大正藏》第 8 冊，經號 235——CBETA 自己的縮寫寫法為
+            <code>T08n0235</code>。典藏中每一部文本都有這樣的位址：典藏代號、冊數、經號，接著是
+            頁碼、欄位與行數。學會讀懂一個，就能找到其他所有文本。
+            <a href="./read.html">這裡教你實際打開它。</a></span
+          >
         </p>
       </div>
 
       <p class="disclaimer">
-        Scope and volume numbers are drawn from CBETA's published copyright and rights-holder
-        notices (Daizō Shuppansha, Kokusho Kankōkai, the National Central Library in Taipei,
-        Yuan Heng Temple, and scholars Du Doucheng and Fang Guangchang, among others), and from
-        Christian Wittern's account of the project. See
-        <a href="https://cbetaonline.dila.edu.tw/en/">CBETA Online</a> for the current,
-        authoritative catalogue.
+        <span data-i18n="en"
+          >Scope and volume numbers are drawn from CBETA's published copyright and
+          rights-holder notices (Daizō Shuppansha, Kokusho Kankōkai, the National Central
+          Library in Taipei, Yuan Heng Temple, and scholars Du Doucheng and Fang Guangchang,
+          among others), and from Christian Wittern's account of the project. See
+          <a href="https://cbetaonline.dila.edu.tw/en/">CBETA Online</a> for the current,
+          authoritative catalogue.</span
+        ><span data-i18n="zh" lang="zh"
+          >範圍與冊數資料取自 CBETA
+          公布的著作權與版權方聲明（包括大藏出版社、國書刊行會、國立中央圖書館台灣分館、元亨寺，
+          以及杜斗城、方廣錩等學者），以及 Christian Wittern
+          對本計畫的記述。目前最新且權威的目錄請見
+          <a href="https://cbetaonline.dila.edu.tw/en/">CBETA Online</a>。</span
+        >
       </p>
     </main>
     <footer class="site">
       <div class="site-footer-inner">
         <p>
-          Unofficial and independent. Not affiliated with, endorsed by, or hosted by CBETA. The
-          real site is at <a href="https://www.cbeta.org/">cbeta.org</a>.
+          <span data-i18n="en"
+            >Unofficial and independent. Not affiliated with, endorsed by, or hosted by CBETA.
+            The real site is at <a href="https://www.cbeta.org/">cbeta.org</a>.</span
+          ><span data-i18n="zh" lang="zh"
+            >非官方、獨立製作，與 CBETA 無關、未經其認可，亦非由其代管。真正的網站在
+            <a href="https://www.cbeta.org/">cbeta.org</a>。</span
+          >
         </p>
       </div>
     </footer>
