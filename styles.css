@@ -3,8 +3,14 @@
   --paper: #faf6ee;
   --paper-dim: #f1ebdd;
   --rule: #d8cdb4;
-  --seal: #a3311f;
-  --seal-dim: #7c2517;
+  --seal: #c23c1f;
+  --seal-dim: #8f2a15;
+  --gold: #c1861f;
+  --gold-dim: #8f6013;
+  --jade: #1f7d5e;
+  --jade-dim: #145a44;
+  --indigo: #2f5480;
+  --indigo-dim: #1f3a5c;
   --measure: 42rem;
 }
 
@@ -23,6 +29,7 @@ html {
 }
 
 body {
+  position: relative;
   margin: 0;
   background: var(--paper);
   color: var(--ink);
@@ -32,6 +39,71 @@ body {
     "Segoe UI",
     sans-serif;
   line-height: 1.6;
+}
+
+/* Full-page background photograph, one per page (set via body.page-*),
+   with a paper-tinted scrim on top so long-form text stays readable. */
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+}
+
+body::before {
+  background-size: cover;
+  background-position: center top;
+}
+
+body::after {
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgb(250 246 238 / 88%) 0%,
+    rgb(250 246 238 / 96%) 30rem,
+    var(--paper) 60rem
+  );
+}
+
+body.page-cave::before {
+  background-image: url("./images/dunhuang-cave16-1907.jpg");
+}
+
+body.page-diamond::before {
+  background-image: url("./images/diamond-sutra-868.jpg");
+}
+
+body.page-calligraphy::before {
+  background-image: url("./images/zhang-jizhi-sutra.jpg");
+}
+
+body.page-text::before {
+  background-image: url("./images/mogao-sutra.jpg");
+  background-position: top center;
+}
+
+.color-bar {
+  height: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--seal) 0% 25%,
+    var(--gold) 25% 50%,
+    var(--jade) 50% 75%,
+    var(--indigo) 75% 100%
+  );
+}
+
+.photo-credit {
+  max-width: var(--measure);
+  margin: 0 0 1.5rem;
+  padding-left: 0.85rem;
+  border-left: 3px solid var(--gold);
+  color: #55504a;
+  font-size: 0.8rem;
+  font-style: italic;
+  line-height: 1.5;
 }
 
 h1,
@@ -73,7 +145,7 @@ button:focus-visible {
 }
 
 header.site {
-  border-bottom: 1px solid var(--rule);
+  border-bottom: 2px solid var(--gold-dim);
   background: var(--paper);
 }
 
@@ -190,6 +262,7 @@ main > ol,
 .panel {
   background: var(--paper-dim);
   border: 1px solid var(--rule);
+  border-left: 4px solid var(--jade);
   border-radius: 0.5rem;
   padding: 1.25rem 1.5rem;
   margin: 1.75rem 0;
@@ -210,9 +283,22 @@ main > ol,
 
 .card {
   border: 1px solid var(--rule);
+  border-top: 4px solid var(--seal);
   border-radius: 0.5rem;
   padding: 1.25rem;
   background: var(--paper-dim);
+}
+
+.card:nth-of-type(4n + 2) {
+  border-top-color: var(--gold);
+}
+
+.card:nth-of-type(4n + 3) {
+  border-top-color: var(--jade);
+}
+
+.card:nth-of-type(4n + 4) {
+  border-top-color: var(--indigo);
 }
 
 .card h2,
@@ -254,6 +340,7 @@ table.canon td {
 
 table.canon th {
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  border-bottom: 2px solid var(--gold-dim);
 }
 
 ol.steps {
@@ -307,13 +394,13 @@ dl.contact dd {
 
 .button-link.secondary {
   background: transparent;
-  color: var(--seal-dim);
-  border: 1px solid var(--seal-dim);
+  color: var(--jade-dim);
+  border: 1px solid var(--jade-dim);
 }
 
 .button-link.secondary:hover {
   background: var(--paper-dim);
-  color: var(--seal);
+  color: var(--jade);
 }
 
 footer.site {
@@ -369,21 +456,6 @@ html[data-lang="zh"] [data-i18n="en"] {
   color: var(--seal-dim);
 }
 
-/* Scroll illustration */
-
-.scroll-art {
-  display: block;
-  width: 100%;
-  max-width: 26rem;
-  height: auto;
-  margin: 0.5rem auto 2rem;
-}
-
-.scroll-art.small {
-  max-width: 10rem;
-  margin: 0 0 1.25rem;
-}
-
 /* Stats strip (replaces boxed-card stats) */
 
 .stats-strip {
@@ -392,8 +464,8 @@ html[data-lang="zh"] [data-i18n="en"] {
   gap: 1.5rem;
   margin: 2rem 0 0.5rem;
   padding: 1.5rem 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+  border-top: 3px solid var(--gold);
+  border-bottom: 3px solid var(--gold);
 }
 
 .stat {
@@ -407,6 +479,19 @@ html[data-lang="zh"] [data-i18n="en"] {
   font-weight: 700;
   color: var(--seal);
   line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-number--gold {
+  color: var(--gold-dim);
+}
+
+.stat-number--jade {
+  color: var(--jade);
+}
+
+.stat-number--indigo {
+  color: var(--indigo);
 }
 
 .stat-label {
@@ -437,8 +522,17 @@ html[data-lang="zh"] [data-i18n="en"] {
 }
 
 .quicklinks li {
-  padding: 0.85rem 0;
+  padding: 0.85rem 0 0.85rem 0.85rem;
   border-bottom: 1px solid var(--rule);
+  border-left: 3px solid var(--seal);
+}
+
+.quicklinks li:nth-child(2) {
+  border-left-color: var(--jade);
+}
+
+.quicklinks li:nth-child(3) {
+  border-left-color: var(--indigo);
 }
 
 .quicklinks li:first-child {
