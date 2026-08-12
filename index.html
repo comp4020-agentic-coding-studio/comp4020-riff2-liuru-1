@@ -1,9 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>A way into CBETA — an unofficial front door to the Chinese Buddhist canon</title>
+    <title
+      data-title-en="A way into CBETA — an unofficial front door to the Chinese Buddhist canon"
+      data-title-zh="走進 CBETA——漢文大藏經的非官方入口"
+      >A way into CBETA — an unofficial front door to the Chinese Buddhist canon</title
+    >
     <meta
       name="description"
       content="An unofficial guide to CBETA, the digital Chinese Buddhist canon: what it holds, how to actually read something in it, and how to support the real project."
@@ -15,8 +19,14 @@
     <header class="site">
       <div class="site-header-inner">
         <a class="site-title" href="./"
-          >A way into CBETA<small>an unofficial guide, not the archive itself</small></a
+          ><span data-i18n="en">A way into CBETA</span><span data-i18n="zh" lang="zh"
+            >走進 CBETA</span
+          ><small
+            ><span data-i18n="en">an unofficial guide, not the archive itself</span
+            ><span data-i18n="zh" lang="zh">非官方指南，並非典藏本身</span></small
+          ></a
         >
+        <button class="lang-toggle" type="button" aria-label="Switch to Chinese">中文</button>
         <button
           class="nav-toggle"
           type="button"
@@ -26,82 +36,250 @@
           Menu
         </button>
         <nav class="primary" id="primary-nav" aria-label="Primary">
-          <a href="./">Home</a>
-          <a href="./about.html">About CBETA</a>
-          <a href="./collection.html">The collection</a>
-          <a href="./read.html">How to read a sutra</a>
-          <a href="./contact.html">Support &amp; contact</a>
+          <a href="./"
+            ><span data-i18n="en">Home</span><span data-i18n="zh" lang="zh">首頁</span></a
+          >
+          <a href="./about.html"
+            ><span data-i18n="en">About CBETA</span><span data-i18n="zh" lang="zh"
+              >關於 CBETA</span
+            ></a
+          >
+          <a href="./collection.html"
+            ><span data-i18n="en">The collection</span><span data-i18n="zh" lang="zh"
+              >館藏內容</span
+            ></a
+          >
+          <a href="./read.html"
+            ><span data-i18n="en">How to read a sutra</span><span data-i18n="zh" lang="zh"
+              >如何閱讀經文</span
+            ></a
+          >
+          <a href="./contact.html"
+            ><span data-i18n="en">Support &amp; contact</span><span data-i18n="zh" lang="zh"
+              >支持與聯絡</span
+            ></a
+          >
         </nav>
       </div>
     </header>
     <main id="main">
-      <h1>The canon is enormous. The front door isn't.</h1>
+      <svg
+        class="scroll-art"
+        viewBox="0 0 400 160"
+        role="img"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <rect x="0" y="8" width="24" height="144" rx="12" fill="#7c2517" />
+        <rect x="4" y="8" width="4" height="144" fill="#a3311f" opacity="0.5" />
+        <rect x="376" y="8" width="24" height="144" rx="12" fill="#7c2517" />
+        <rect x="392" y="8" width="4" height="144" fill="#a3311f" opacity="0.5" />
+        <rect x="22" y="16" width="356" height="128" fill="#f1ebdd" stroke="#d8cdb4" stroke-width="2" />
+        <g stroke="#d8cdb4" stroke-width="1">
+          <line x1="70" y1="26" x2="70" y2="134" />
+          <line x1="118" y1="26" x2="118" y2="134" />
+          <line x1="166" y1="26" x2="166" y2="134" />
+          <line x1="214" y1="26" x2="214" y2="134" />
+          <line x1="262" y1="26" x2="262" y2="134" />
+          <line x1="310" y1="26" x2="310" y2="134" />
+        </g>
+        <g fill="#241f1a" opacity="0.55">
+          <rect x="76" y="40" width="6" height="10" />
+          <rect x="76" y="58" width="6" height="6" />
+          <rect x="76" y="78" width="6" height="14" />
+          <rect x="124" y="46" width="6" height="8" />
+          <rect x="124" y="66" width="6" height="12" />
+          <rect x="172" y="40" width="6" height="10" />
+          <rect x="172" y="70" width="6" height="6" />
+          <rect x="220" y="50" width="6" height="16" />
+          <rect x="268" y="44" width="6" height="10" />
+          <rect x="268" y="72" width="6" height="8" />
+          <rect x="316" y="50" width="6" height="12" />
+        </g>
+        <circle cx="330" cy="112" r="16" fill="#a3311f" opacity="0.85" />
+        <rect x="323" y="105" width="14" height="14" fill="#faf6ee" opacity="0.9" />
+      </svg>
+
+      <h1>
+        <span data-i18n="en">An unofficial guide to CBETA's digital canon</span
+        ><span data-i18n="zh" lang="zh">CBETA 數位大藏經的非官方指南</span>
+      </h1>
       <p class="lede">
-        <a href="https://www.cbeta.org/">CBETA</a>, the Chinese Buddhist Electronic Text
-        Association, has spent almost thirty years turning the Chinese Buddhist canon —
-        thousands of scrolls, tens of thousands of pages — into a searchable digital archive
-        that scholars everywhere now treat as the default. It is one of the great quiet
-        achievements of the digital humanities. Its homepage does not tell you any of this.
+        <span data-i18n="en"
+          ><a href="https://www.cbeta.org/">CBETA</a>, the Chinese Buddhist Electronic Text
+          Association, has spent almost thirty years turning the Chinese Buddhist canon —
+          thousands of scrolls, tens of thousands of pages — into a searchable digital archive
+          that scholars everywhere now treat as the default. It's one of the more complete
+          Buddhist digitisation projects anywhere, though its own homepage doesn't say any of
+          this to a first-time visitor.</span
+        ><span data-i18n="zh" lang="zh"
+          ><a href="https://www.cbeta.org/">CBETA</a>（中華電子佛典協會）花了將近三十年，把數千卷、
+          數萬頁的漢文佛教大藏經，整理成學界公認的標準數位典藏。這是佛教數位化工程中最完整的成果
+          之一，但這件事，CBETA 自己的首頁並沒有告訴你。</span
+        >
       </p>
 
       <div class="panel">
-        <h2>Why this page exists</h2>
+        <h2>
+          <span data-i18n="en">How this guide differs from cbeta.org</span
+          ><span data-i18n="zh" lang="zh">這份指南和 cbeta.org 有何不同</span>
+        </h2>
         <p>
-          Land on <a href="https://www.cbeta.org/">cbeta.org</a> without already knowing what
-          a Tripiṭaka is, and you meet six dense navigation menus, a donation drive, and links
-          to at least two versions of the site with no indication of which one you want. If you
-          read English rather than Chinese, the only page written for you is a fundraising
-          form. None of that is a small thing to fix — CBETA is a foundation, not a startup,
-          and rebuilding its own site is not this page's job.
+          <span data-i18n="en"
+            >cbeta.org is built for people who already know the collection — six navigation
+            menus, a donation drive, and no plain-language overview for someone arriving cold.
+            This page assumes less.</span
+          ><span data-i18n="zh" lang="zh"
+            >cbeta.org 是為早已熟悉這套典藏的人設計的：六個密集的導覽選單、一個募款專區，卻沒有
+            給第一次造訪的人看的白話說明。這份指南假設你什麼都還不知道。</span
+          >
         </p>
-        <p>
-          What a smaller page can do is add the door CBETA's own site skips: explain what's
-          actually in the archive, show you how to find and read one real text in it, and then
-          hand you off to the genuine thing. This page does that and nothing more — it is not
-          affiliated with CBETA, and it does not host any of their texts.
-        </p>
+        <ul>
+          <li>
+            <span data-i18n="en"
+              ><strong>What it explains</strong> — what's actually inside the archive, over the
+              next few pages.</span
+            ><span data-i18n="zh" lang="zh"
+              ><strong>說明什麼</strong>——接下來幾頁會告訴你典藏裡實際有什麼。</span
+            >
+          </li>
+          <li>
+            <span data-i18n="en"
+              ><strong>What it adds</strong> — a five-step walkthrough that ends with a real
+              sūtra open on your screen.</span
+            ><span data-i18n="zh" lang="zh"
+              ><strong>多做了什麼</strong>——一份五步驟的操作指南，帶你打開一部真正的經文。</span
+            >
+          </li>
+          <li>
+            <span data-i18n="en"
+              ><strong>What it isn't</strong> — an official CBETA page, a mirror of their texts,
+              or a replacement for cbeta.org.</span
+            ><span data-i18n="zh" lang="zh"
+              ><strong>不是什麼</strong>——不是 CBETA 的官方頁面，不存放他們的文本，也不是
+              cbeta.org 的替代品。</span
+            >
+          </li>
+        </ul>
       </div>
 
-      <h2>Three things worth knowing before you click through</h2>
-      <div class="card-grid">
-        <div class="card">
-          <h3>It's bigger than one canon</h3>
-          <p>
-            The core is the Taishō Tripiṭaka, but CBETA has added the Xuzangjing, the Jiaxing
-            Canon, stone-carved sutra rubbings and modern scholarship on top of it. See
-            <a href="./collection.html">the collection</a>.
-          </p>
+      <h2>
+        <span data-i18n="en">CBETA in numbers, end of 2025</span
+        ><span data-i18n="zh" lang="zh">CBETA 概況（截至 2025 年底）</span>
+      </h2>
+      <div class="stats-strip">
+        <div class="stat">
+          <span class="stat-number">4,868</span>
+          <span class="stat-label"
+            ><span data-i18n="en">Texts digitised (部)</span
+            ><span data-i18n="zh" lang="zh">已收錄佛典（部）</span></span
+          >
         </div>
-        <div class="card">
-          <h3>You can read it two ways</h3>
-          <p>
-            A browser tool for searching and citing, or a desktop app for reading offline.
-            Neither assumes you already know the citation system. See
-            <a href="./read.html">how to read a sutra</a>.
-          </p>
+        <div class="stat">
+          <span class="stat-number">21,955</span>
+          <span class="stat-label"
+            ><span data-i18n="en">Fascicles (卷)</span
+            ><span data-i18n="zh" lang="zh">卷數（卷）</span></span
+          >
         </div>
-        <div class="card">
-          <h3>It runs on donations and volunteers</h3>
-          <p>
-            Money keeps digitisation staff paid; code contributions on GitHub keep the tools
-            improving. See <a href="./contact.html">support &amp; contact</a>.
-          </p>
+        <div class="stat">
+          <span class="stat-number">220M+</span>
+          <span class="stat-label"
+            ><span data-i18n="en">Chinese characters transcribed</span
+            ><span data-i18n="zh" lang="zh">已校訂漢字</span></span
+          >
+        </div>
+        <div class="stat">
+          <span class="stat-number">1.89M</span>
+          <span class="stat-label"
+            ><span data-i18n="en">CBETA Online users, 198 countries</span
+            ><span data-i18n="zh" lang="zh">CBETA Online 使用者（198 個國家）</span></span
+          >
         </div>
       </div>
+      <p class="stats-source">
+        <span data-i18n="en"
+          >Figures from CBETA's own year-end announcements; see
+          <a href="https://www.cbeta.org/">cbeta.org</a> for current totals.</span
+        ><span data-i18n="zh" lang="zh"
+          >數字引自 CBETA 官方年度公告，最新數據請見
+          <a href="https://www.cbeta.org/">cbeta.org</a>。</span
+        >
+      </p>
+
+      <h2>
+        <span data-i18n="en">Where to go next</span
+        ><span data-i18n="zh" lang="zh">接下來可以看</span>
+      </h2>
+      <ul class="quicklinks">
+        <li>
+          <a href="./collection.html"
+            ><span data-i18n="en">The collection</span
+            ><span data-i18n="zh" lang="zh">館藏內容</span></a
+          >
+          <span class="quicklink-desc"
+            ><span data-i18n="en"
+              >Six canons stacked on top of the Taishō Tripiṭaka.</span
+            ><span data-i18n="zh" lang="zh"
+              >以《大正藏》為核心疊加而成的六套典藏。</span
+            ></span
+          >
+        </li>
+        <li>
+          <a href="./read.html"
+            ><span data-i18n="en">How to read a sūtra</span
+            ><span data-i18n="zh" lang="zh">如何閱讀經文</span></a
+          >
+          <span class="quicklink-desc"
+            ><span data-i18n="en"
+              >A browser tool and a desktop app — five steps to a real text.</span
+            ><span data-i18n="zh" lang="zh"
+              >線上工具與桌面軟體——五步驟打開一部真正的經文。</span
+            ></span
+          >
+        </li>
+        <li>
+          <a href="./contact.html"
+            ><span data-i18n="en">Support &amp; contact</span
+            ><span data-i18n="zh" lang="zh">支持與聯絡</span></a
+          >
+          <span class="quicklink-desc"
+            ><span data-i18n="en"
+              >Donations keep staff paid; code keeps the tools improving.</span
+            ><span data-i18n="zh" lang="zh"
+              >捐款維持人事運作，程式貢獻讓工具持續進步。</span
+            ></span
+          >
+        </li>
+      </ul>
 
       <p class="disclaimer">
-        This is a course exercise for COMP4020 (an "unsolicited redesign" of a real
-        organisation's site), built to point people at CBETA's actual work, not to replace it.
-        The real thing is at <a href="https://www.cbeta.org/">cbeta.org</a> and
-        <a href="https://cbetaonline.dila.edu.tw/">cbetaonline.dila.edu.tw</a>.
+        <span data-i18n="en"
+          >This is a course exercise for COMP4020 (an "unsolicited redesign" of a real
+          organisation's site), built to point people at CBETA's actual work, not to replace it.
+          The real thing is at <a href="https://www.cbeta.org/">cbeta.org</a> and
+          <a href="https://cbetaonline.dila.edu.tw/">cbetaonline.dila.edu.tw</a>.</span
+        ><span data-i18n="zh" lang="zh"
+          >這是 COMP4020
+          課程作業的練習（對真實組織網站進行「未受邀請的重新設計」），目的是引導使用者前往
+          CBETA 真正的成果，而非取代它。真正的網站在
+          <a href="https://www.cbeta.org/">cbeta.org</a> 與
+          <a href="https://cbetaonline.dila.edu.tw/">cbetaonline.dila.edu.tw</a>。</span
+        >
       </p>
     </main>
     <footer class="site">
       <div class="site-footer-inner">
         <p>
-          Unofficial and independent. Not affiliated with, endorsed by, or hosted by CBETA. All
-          facts here are drawn from CBETA's own site and published scholarship about the
-          project, then rewritten in plain English for a first-time visitor.
+          <span data-i18n="en"
+            >Unofficial and independent. Not affiliated with, endorsed by, or hosted by CBETA.
+            All facts here are drawn from CBETA's own site and published scholarship about the
+            project, then rewritten in plain English for a first-time visitor.</span
+          ><span data-i18n="zh" lang="zh"
+            >非官方、獨立製作，與 CBETA
+            無關、未經其認可，亦非由其代管。頁面上的所有事實均取自 CBETA
+            官方網站與相關學術文獻，並以淺白文字重新撰寫，方便初次造訪者閱讀。</span
+          >
         </p>
       </div>
     </footer>
