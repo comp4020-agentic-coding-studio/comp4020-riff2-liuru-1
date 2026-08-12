@@ -15,3 +15,32 @@ for (const link of document.querySelectorAll<HTMLAnchorElement>("nav.primary a")
     link.setAttribute("aria-current", "page");
   }
 }
+
+type SiteLang = "en" | "zh";
+const LANG_KEY = "site-lang";
+const langToggle = document.querySelector<HTMLButtonElement>(".lang-toggle");
+const titleEl = document.querySelector("title");
+const titleEn = titleEl?.dataset.titleEn ?? document.title;
+const titleZh = titleEl?.dataset.titleZh ?? document.title;
+
+function applyLang(lang: SiteLang) {
+  document.documentElement.lang = lang;
+  document.documentElement.dataset.lang = lang;
+  document.title = lang === "en" ? titleEn : titleZh;
+  if (langToggle) {
+    langToggle.textContent = lang === "en" ? "中文" : "English";
+    langToggle.setAttribute(
+      "aria-label",
+      lang === "en" ? "Switch to Chinese" : "切換為英文 (switch to English)",
+    );
+  }
+}
+
+const savedLang = localStorage.getItem(LANG_KEY);
+applyLang(savedLang === "zh" ? "zh" : "en");
+
+langToggle?.addEventListener("click", () => {
+  const next: SiteLang = document.documentElement.dataset.lang === "zh" ? "en" : "zh";
+  localStorage.setItem(LANG_KEY, next);
+  applyLang(next);
+});
