@@ -109,7 +109,14 @@ body.page-text::before {
 h1,
 h2,
 h3 {
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-family:
+    Georgia,
+    "Iowan Old Style",
+    "Palatino Linotype",
+    "Noto Serif TC",
+    "Songti TC",
+    "PMingLiU",
+    serif;
   line-height: 1.2;
   text-wrap: balance;
 }
@@ -160,7 +167,14 @@ header.site {
 }
 
 .site-title {
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-family:
+    Georgia,
+    "Iowan Old Style",
+    "Palatino Linotype",
+    "Noto Serif TC",
+    "Songti TC",
+    "PMingLiU",
+    serif;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--ink);
@@ -339,7 +353,14 @@ table.canon td {
 }
 
 table.canon th {
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-family:
+    Georgia,
+    "Iowan Old Style",
+    "Palatino Linotype",
+    "Noto Serif TC",
+    "Songti TC",
+    "PMingLiU",
+    serif;
   border-bottom: 2px solid var(--gold-dim);
 }
 
@@ -474,7 +495,14 @@ html[data-lang="zh"] [data-i18n="en"] {
 
 .stat-number {
   display: block;
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-family:
+    Georgia,
+    "Iowan Old Style",
+    "Palatino Linotype",
+    "Noto Serif TC",
+    "Songti TC",
+    "PMingLiU",
+    serif;
   font-size: 2rem;
   font-weight: 700;
   color: var(--seal);
